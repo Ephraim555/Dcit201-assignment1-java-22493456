@@ -1,3 +1,4 @@
+// Name: Ephraim Sowah-Ablorh SID: 22493456 QUESTION 1
 public class Vehicle {
     private final String registrationNumber;
     private final int capacity;
@@ -23,6 +24,6 @@ public class Vehicle {
     }
 
     public String getDetails(){
-        return "Registration Number: " + registrationNumber + " | Capacity: " + capacity;
+        return "Reg: " + registrationNumber + " | Capacity: " + capacity;
     }
 }
