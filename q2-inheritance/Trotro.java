@@ -1,4 +1,4 @@
-// Name: Ephraim Sowah-Ablorh SID: 22493456 QUESTION 1
+// Name: Ephraim Sowah-Ablorh SID: 22493456 QUESTION 2
 public class Trotro  extends Vehicle{
     private String route;
     

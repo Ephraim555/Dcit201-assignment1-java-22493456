@@ -1,4 +1,4 @@
-// Name: Ephraim Sowah-Ablorh SID: 22493456 QUESTION 1
+// Name: Ephraim Sowah-Ablorh SID: 22493456 QUESTION 2
 public class Taxi extends Vehicle{
     private boolean isAirConditioned;
 
@@ -8,11 +8,11 @@ public class Taxi extends Vehicle{
     }
 
     @Override
-    public double calculateFare(){
+    public double calculateFare(double km){
         if (isAirConditioned == true){
-            return super.calculateFare() + (0.2 * super.calculateFare());
+            return super.calculateFare(km) + (0.2 * super.calculateFare(km));
         }
-        return super.calculateFare;
+        return super.calculateFare(km);
     }
     @Override
     public String getDetails(){
