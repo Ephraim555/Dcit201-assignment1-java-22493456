@@ -4,9 +4,10 @@ public class Employee {
     private String staffId;
     private double monthlySalary;
 
-    public Employee(String name, String staffId){
+    public Employee(String name, String staffId, double monthlySalary){
         this.name = name;
         this.staffId= staffId;
+        this.monthlySalary = monthlySalary;
     }
 
     public String getName(){
@@ -21,16 +22,12 @@ public class Employee {
         return monthlySalary;
     }
 
-    public void setMonthlyPay(double amount){
-        this.monthlySalary = amount;
-    }
-
     public String getRole(){
         return "Salaried";
     }
 
     @Override
     public String toString(){
-        return "Staff Name: " + this.name + "\n" + "Staff ID: " + this.staffId + "\n" + "Monthly Salary: " + calculatePay() + "\n" +"Role: " + getRole();
+        return "Staff Name: " + this.name + "\n" + "Staff ID: " + this.staffId + "\n" + "Salary: " + String.format("%.2f",calculatePay() )  + "\n" +"Role: " + getRole();
     }
 }

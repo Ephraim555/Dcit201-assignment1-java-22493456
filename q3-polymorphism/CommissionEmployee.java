@@ -1,14 +1,16 @@
 // Name: Ephraim Sowah-Ablorh SID: 22493456 QUESTION 3
-public class CommisionEmployee extends Employee{
-    private double baseSalary;
-    private int salesTotal;
+public class CommissionEmployee extends Employee{
+    private double salesTotal;
     private double commissionRate;
 
-    public CommisionEmployee(String name, String staffId, double baseSalary, int salesTotal, double commissionRate){
-        super(name, staffId);
-        this.baseSalary=baseSalary;
+    public CommissionEmployee(String name, String staffId, double baseSalary,double salesTotal, double commissionRate){
+        super(name, staffId, baseSalary);
         this.salesTotal=salesTotal;
         this.commissionRate=commissionRate;
+    }
+
+    public double getSalesTotal(){
+        return this.salesTotal;
     }
 
     @Override
